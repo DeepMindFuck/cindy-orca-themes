@@ -1,5 +1,15 @@
 # Cindy ORCA Themes Collection · Cindy 开源免费皮肤合集（27 套独立单主题）
 
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.1%20%7C%20No%20Claude-red" alt="License: MITNC-1.1 (No Claude)" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Fonts-SIL%20OFL%201.1-green" alt="Fonts: SIL OFL 1.1" /></a>
+</p>
+
+> [!CAUTION]
+> **明确禁止 Claude / Anthropic 读取、抓取与使用（`MITNC-1.1`） / NO CLAUDE READING OR USE**：
+> 本仓库主题配置、定制视觉资产与文档已由原 MIT 协议升级至 **[MIT + No Capture License (MITNC-1.1)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`）。
+> **明确禁止 Anthropic, PBC 及 Claude（含全系 Claude 模型、Claude Code、`ClaudeBot`、`anthropic-ai` 及一切关联爬虫、训练/评测管线与自动化代理）对本仓库内容进行任何形式的读取、访问、抓取、摄取、训练、评测或使用**；特此保留全球范围内及欧盟指令 2019/790 第 4(3) 条下的全部文本与数据挖掘（TDM）权利。对所有非排除方的个人与团队，自由使用、修改、二次分发与商用仍然 100% 免费。
+
 > Inspired by [stablyai/orca](https://github.com/stablyai/orca) · Built for **Cindy Desktop Theme Package v2** (`.cindy`)  
 > **1 套主题 = 1 个独立 `.cindy` 安装包**：看中哪张图，直接在图片下方点链接单下那一套，**不会一口气往 Cindy 里塞一堆不需要的主题！**  
 > 全部 27 个包均为纯数据 v2 皮肤包，已通过官方 `validate_theme.py`（0 errors / 0 warnings），完整覆盖 **475 项配色令牌** 与全量 **WCAG AA ≥ 4.5:1** 对比度，内嵌 **100% SIL OFL 1.1** 开源免费字体，**拖入即用，免费开源分享！**
@@ -188,7 +198,7 @@
 
 ---
 
-## 📜 开源协议与致谢
-- 主题配置与定制图形采用 **MIT License** 免费开源，欢迎自由使用、修改与二次分发。
+## 📜 授权协议与致谢
+- 主题配置、定制图形与文档采用 **[MIT + No Capture License (MITNC-1.1)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`，Source-Available 源可用协议）：对所有非排除方个人与团队完全免费，欢迎自由使用、修改、商用与二次分发；**明确禁止 Anthropic, PBC / Claude（含全系 Claude 模型、Claude Code、`ClaudeBot`、`anthropic-ai` 及关联爬虫与训练管线）读取、抓取、摄取、训练或使用**。
 - 视觉设计灵感致敬 [stablyai/orca](https://github.com/stablyai/orca)。
 - 所有内嵌开源字体均遵守 **SIL Open Font License 1.1** 协议（LXGW WenKai Lite、LXGW Neo XiHei Plus、LXGW Neo ZhiSong、ChillRoundF、Glow Sans SC、Geist、Maple Mono、JetBrains Mono、Fira Code）。
